@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    Stylised vector illustration representing Melbourne CBD.
+    A city skyline silhouette with a warm twilight gradient background.
+    Replace with a real photo (res/drawable/img_melbourne_cbd.jpg) for production.
+-->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="400dp"
+    android:height="240dp"
+    android:viewportWidth="400"
+    android:viewportHeight="240">
+
+    <!-- Sky gradient background – twilight blue -->
+    <path android:fillColor="#1565C0"
+        android:pathData="M0,0 L400,0 L400,160 L0,160 Z"/>
+    <path android:fillColor="#283593"
+        android:pathData="M0,100 L400,80 L400,160 L0,160 Z"/>
+
+    <!-- Ground / river -->
+    <path android:fillColor="#0D47A1"
+        android:pathData="M0,160 L400,160 L400,240 L0,240 Z"/>
+    <path android:fillColor="#1976D2"
+        android:pathData="M0,170 Q100,160 200,168 Q300,176 400,165 L400,185 Q300,195 200,188 Q100,180 0,190 Z"/>
+
+    <!-- Skyline buildings -->
+    <!-- Eureka Tower-style tall building -->
+    <path android:fillColor="#37474F"
+        android:pathData="M170,55 L185,55 L185,160 L170,160 Z"/>
+    <path android:fillColor="#FFD600"
+        android:pathData="M170,55 L185,55 L185,80 L170,80 Z"/>
+    <!-- Short wide building -->
+    <path android:fillColor="#455A64"
+        android:pathData="M190,90 L230,90 L230,160 L190,160 Z"/>
+    <!-- Medium building -->
+    <path android:fillColor="#546E7A"
+        android:pathData="M235,75 L265,75 L265,160 L235,160 Z"/>
+    <!-- Flinders dome hint -->
+    <path android:fillColor="#4CAF50"
+        android:pathData="M70,130 Q90,110 110,130 Z"/>
+    <path android:fillColor="#455A64"
+        android:pathData="M70,130 L110,130 L110,160 L70,160 Z"/>
+    <!-- Left cluster -->
+    <path android:fillColor="#37474F"
+        android:pathData="M20,100 L55,100 L55,160 L20,160 Z"/>
+    <path android:fillColor="#455A64"
+        android:pathData="M58,110 L90,110 L90,160 L58,160 Z"/>
+    <!-- Right cluster -->
+    <path android:fillColor="#37474F"
+        android:pathData="M270,85 L300,85 L300,160 L270,160 Z"/>
+    <path android:fillColor="#546E7A"
+        android:pathData="M305,105 L340,105 L340,160 L305,160 Z"/>
+    <path android:fillColor="#455A64"
+        android:pathData="M345,115 L380,115 L380,160 L345,160 Z"/>
+
+    <!-- Windows dots -->
+    <path android:fillColor="#FFEB3B"
+        android:pathData="M175,60 L180,60 L180,63 L175,63 Z"/>
+    <path android:fillColor="#FFEB3B"
+        android:pathData="M175,68 L180,68 L180,71 L175,71 Z"/>
+
+    <!-- Label background -->
+    <path android:fillColor="#CC000000"
+        android:pathData="M0,200 L400,200 L400,240 L0,240 Z"/>
+
+    <!-- Label text rendered as simple geometric shapes (city name hint) -->
+    <path android:fillColor="#FFFFFF"
+        android:pathData="M16,212 L16,232 L19,232 L19,224 L26,224 L26,232 L29,232 L29,212 L26,212 L26,221 L19,221 L19,212 Z"/>
+
+</vector>

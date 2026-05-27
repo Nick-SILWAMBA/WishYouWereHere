@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    Stylised vector illustration representing the Great Ocean Road / Twelve Apostles.
+    Ocean gradient foreground with limestone rock stacks silhouettes.
+    Replace with a real photo for production.
+-->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="400dp"
+    android:height="240dp"
+    android:viewportWidth="400"
+    android:viewportHeight="240">
+
+    <!-- Sky – vibrant blue -->
+    <path android:fillColor="#039BE5"
+        android:pathData="M0,0 L400,0 L400,140 L0,140 Z"/>
+    <!-- Horizon glow -->
+    <path android:fillColor="#81D4FA"
+        android:pathData="M0,110 Q200,90 400,115 L400,140 L0,140 Z"/>
+
+    <!-- Ocean -->
+    <path android:fillColor="#0277BD"
+        android:pathData="M0,140 L400,140 L400,240 L0,240 Z"/>
+    <!-- Wave highlights -->
+    <path android:fillColor="#29B6F6"
+        android:pathData="M0,155 Q50,148 100,155 Q150,162 200,155 Q250,148 300,155 Q350,162 400,155 L400,160 Q350,167 300,160 Q250,153 200,160 Q150,167 100,160 Q50,153 0,160 Z"/>
+    <path android:fillColor="#4FC3F7"
+        android:pathData="M0,175 Q80,168 160,175 Q240,182 320,175 Q360,171 400,175 L400,179 Q360,175 320,179 Q240,186 160,179 Q80,172 0,179 Z"/>
+
+    <!-- Rock stacks (Twelve Apostles) -->
+    <path android:fillColor="#8D6E63"
+        android:pathData="M60,100 Q65,85 70,100 L70,140 L60,140 Z"/>
+    <path android:fillColor="#795548"
+        android:pathData="M90,90 Q97,72 104,90 L104,140 L90,140 Z"/>
+    <path android:fillColor="#8D6E63"
+        android:pathData="M115,105 Q120,92 125,105 L125,140 L115,140 Z"/>
+    <path android:fillColor="#6D4C41"
+        android:pathData="M150,88 Q158,68 166,88 L166,140 L150,140 Z"/>
+    <path android:fillColor="#795548"
+        android:pathData="M180,98 Q186,84 192,98 L192,140 L180,140 Z"/>
+    <path android:fillColor="#8D6E63"
+        android:pathData="M260,92 Q267,76 274,92 L274,140 L260,140 Z"/>
+    <path android:fillColor="#6D4C41"
+        android:pathData="M290,102 Q296,90 302,102 L302,140 L290,140 Z"/>
+    <path android:fillColor="#795548"
+        android:pathData="M320,86 Q328,68 336,86 L336,140 L320,140 Z"/>
+    <path android:fillColor="#8D6E63"
+        android:pathData="M350,108 Q355,97 360,108 L360,140 L350,140 Z"/>
+
+    <!-- Cliff face on right -->
+    <path android:fillColor="#5D4037"
+        android:pathData="M370,60 L400,50 L400,140 L370,140 Z"/>
+
+    <!-- Clouds -->
+    <path android:fillColor="#FFFFFFCC"
+        android:pathData="M30,30 Q40,20 55,28 Q65,18 78,26 Q85,22 92,30 Q85,38 30,38 Z"/>
+    <path android:fillColor="#FFFFFFCC"
+        android:pathData="M280,20 Q295,10 315,18 Q325,10 338,18 Q345,14 352,22 Q345,30 280,28 Z"/>
+
+    <!-- Label background -->
+    <path android:fillColor="#CC1565C0"
+        android:pathData="M0,200 L400,200 L400,240 L0,240 Z"/>
+
+</vector>

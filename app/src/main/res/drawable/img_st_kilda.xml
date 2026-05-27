@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    Stylised vector illustration representing St Kilda Beach, Melbourne.
+    Warm sunset palette with pier, Luna Park arch hint, and beach.
+    Replace with a real photo for production.
+-->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="400dp"
+    android:height="240dp"
+    android:viewportWidth="400"
+    android:viewportHeight="240">
+
+    <!-- Sunset sky -->
+    <path android:fillColor="#FF7043"
+        android:pathData="M0,0 L400,0 L400,120 L0,120 Z"/>
+    <path android:fillColor="#FFCC02"
+        android:pathData="M0,80 Q200,60 400,80 L400,120 L0,120 Z"/>
+    <!-- Sun -->
+    <path android:fillColor="#FFD600"
+        android:pathData="M195,50 A20,20 0 1,1 205,50 Z"/>
+
+    <!-- Sea -->
+    <path android:fillColor="#0288D1"
+        android:pathData="M0,120 L400,120 L400,190 L0,190 Z"/>
+    <!-- Sea shimmer -->
+    <path android:fillColor="#039BE5"
+        android:pathData="M0,130 Q100,124 200,132 Q300,140 400,130 L400,137 Q300,147 200,139 Q100,131 0,137 Z"/>
+
+    <!-- Sandy beach -->
+    <path android:fillColor="#FFE0B2"
+        android:pathData="M0,185 Q200,175 400,183 L400,240 L0,240 Z"/>
+
+    <!-- St Kilda Pier -->
+    <path android:fillColor="#5D4037"
+        android:pathData="M180,120 L220,120 L220,185 L180,185 Z"/>
+    <path android:fillColor="#6D4C41"
+        android:pathData="M160,118 L240,118 L240,122 L160,122 Z"/>
+    <!-- Pier posts -->
+    <path android:fillColor="#4E342E"
+        android:pathData="M168,122 L172,122 L172,185 L168,185 Z"/>
+    <path android:fillColor="#4E342E"
+        android:pathData="M190,122 L194,122 L194,185 L190,185 Z"/>
+    <path android:fillColor="#4E342E"
+        android:pathData="M206,122 L210,122 L210,185 L206,185 Z"/>
+    <path android:fillColor="#4E342E"
+        android:pathData="M228,122 L232,122 L232,185 L228,185 Z"/>
+
+    <!-- Luna Park face arch (stylised) -->
+    <path android:fillColor="#E53935"
+        android:pathData="M40,90 Q70,50 100,90 L95,90 Q70,58 45,90 Z"/>
+    <path android:fillColor="#E53935"
+        android:pathData="M40,90 L40,140 L50,140 L50,90 Z"/>
+    <path android:fillColor="#E53935"
+        android:pathData="M90,90 L90,140 L100,140 L100,90 Z"/>
+    <!-- Arch eyes -->
+    <path android:fillColor="#FFFFFF"
+        android:pathData="M55,75 A6,6 0 1,1 61,75 Z"/>
+    <path android:fillColor="#FFFFFF"
+        android:pathData="M75,75 A6,6 0 1,1 81,75 Z"/>
+    <!-- Arch smile -->
+    <path android:fillColor="#FFFFFF"
+        android:pathData="M52,85 Q70,95 88,85 L86,83 Q70,92 54,83 Z"/>
+
+    <!-- Palm trees -->
+    <path android:fillColor="#4E342E"
+        android:pathData="M330,100 L334,100 L336,185 L328,185 Z"/>
+    <path android:fillColor="#2E7D32"
+        android:pathData="M332,100 Q310,80 305,65 Q320,75 332,98 Z"/>
+    <path android:fillColor="#388E3C"
+        android:pathData="M332,100 Q355,78 362,62 Q348,74 332,98 Z"/>
+    <path android:fillColor="#2E7D32"
+        android:pathData="M332,100 Q315,90 308,80 Q322,86 332,100 Z"/>
+
+    <!-- Clouds -->
+    <path android:fillColor="#FFFFFF88"
+        android:pathData="M240,25 Q258,14 275,22 Q285,15 294,23 Q298,18 304,26 Q298,33 240,32 Z"/>
+
+    <!-- Label background -->
+    <path android:fillColor="#CC37474F"
+        android:pathData="M0,200 L400,200 L400,240 L0,240 Z"/>
+
+</vector>

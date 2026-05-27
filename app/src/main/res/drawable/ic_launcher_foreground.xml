@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <path android:fillColor="#1B5E99"
+        android:pathData="M0,0 L108,0 L108,108 L0,108 Z"/>
+    <!-- Globe circle -->
+    <path android:fillColor="#FFFFFF"
+        android:pathData="M54,20 A34,34 0 1,1 53.99,20 Z"/>
+    <path android:fillColor="#1B5E99"
+        android:pathData="M54,24 A30,30 0 1,1 53.99,24 Z"/>
+    <!-- Longitude lines -->
+    <path android:fillColor="#FFFFFF"
+        android:pathData="M54,24 Q62,39 62,54 Q62,69 54,84 Q46,69 46,54 Q46,39 54,24 Z"/>
+    <!-- Latitude line -->
+    <path android:fillColor="#FFFFFF"
+        android:pathData="M24,54 Q54,46 84,54 Q54,62 24,54 Z"/>
+    <!-- Location pin -->
+    <path android:fillColor="#F57C00"
+        android:pathData="M54,72 L60,84 L54,82 L48,84 Z"/>
+    <path android:fillColor="#F57C00"
+        android:pathData="M54,62 A8,8 0 1,1 53.99,62 Z"/>
+</vector>

@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <style name="Theme.WishYouWereHere" parent="Theme.MaterialComponents.Light.DarkActionBar">
+        <item name="colorPrimary">@color/colorPrimary</item>
+        <item name="colorPrimaryVariant">@color/colorPrimaryVariant</item>
+        <item name="colorOnPrimary">@color/colorOnPrimary</item>
+        <item name="colorSecondary">@color/colorAccent</item>
+        <item name="colorOnSecondary">@color/colorOnSecondary</item>
+        <item name="android:statusBarColor">@color/colorPrimaryDark</item>
+        <item name="android:windowBackground">@color/backgroundGray</item>
+    </style>
+
+    <!-- Style 1: location name on cards and detail screen title -->
+    <style name="CardTitleStyle">
+        <item name="android:textSize">14sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textColor">@color/primaryText</item>
+        <item name="android:maxLines">1</item>
+        <item name="android:ellipsize">end</item>
+    </style>
+
+    <!-- Style 2: city label on cards and supporting text on detail screen -->
+    <style name="CardSubtitleStyle">
+        <item name="android:textSize">12sp</item>
+        <item name="android:textColor">@color/secondaryText</item>
+        <item name="android:maxLines">1</item>
+        <item name="android:ellipsize">end</item>
+    </style>
+
+    <!-- Larger title variant used on the detail screen -->
+    <style name="DetailTitleStyle" parent="CardTitleStyle">
+        <item name="android:textSize">22sp</item>
+        <item name="android:maxLines">2</item>
+    </style>
+
+    <!-- Subtitle variant for detail screen body text (multi-line) -->
+    <style name="DetailSubtitleStyle" parent="CardSubtitleStyle">
+        <item name="android:textSize">14sp</item>
+        <item name="android:maxLines">100</item>
+        <item name="android:ellipsize">none</item>
+    </style>
+
+</resources>

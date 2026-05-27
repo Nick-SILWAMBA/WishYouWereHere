@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    Stylised vector illustration representing the Dandenong Ranges.
+    Misty mountain ash forest with fern gully and steam train hint.
+    Replace with a real photo for production.
+-->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="400dp"
+    android:height="240dp"
+    android:viewportWidth="400"
+    android:viewportHeight="240">
+
+    <!-- Misty sky -->
+    <path android:fillColor="#B2DFDB"
+        android:pathData="M0,0 L400,0 L400,100 L0,100 Z"/>
+    <!-- Morning mist layers -->
+    <path android:fillColor="#E0F2F1"
+        android:pathData="M0,60 Q100,50 200,62 Q300,74 400,58 L400,80 Q300,94 200,82 Q100,70 0,82 Z"/>
+
+    <!-- Far mountain range -->
+    <path android:fillColor="#80CBC4"
+        android:pathData="M0,80 Q50,55 100,75 Q150,55 200,72 Q250,52 300,70 Q350,50 400,68 L400,100 L0,100 Z"/>
+
+    <!-- Mid-range tree line -->
+    <path android:fillColor="#2E7D32"
+        android:pathData="M0,90 Q30,70 60,88 Q90,68 120,85 Q150,65 180,82 Q210,62 240,80 Q270,60 300,78 Q330,58 360,76 Q380,66 400,74 L400,120 L0,120 Z"/>
+
+    <!-- Mountain ash trunks (tall straight trees) -->
+    <path android:fillColor="#4E342E" android:pathData="M30,88 L34,88 L34,200 L30,200 Z"/>
+    <path android:fillColor="#5D4037" android:pathData="M65,82 L69,82 L69,200 L65,200 Z"/>
+    <path android:fillColor="#4E342E" android:pathData="M108,85 L112,85 L112,200 L108,200 Z"/>
+    <path android:fillColor="#5D4037" android:pathData="M150,78 L154,78 L154,200 L150,200 Z"/>
+    <path android:fillColor="#4E342E" android:pathData="M195,88 L199,88 L199,200 L195,200 Z"/>
+    <path android:fillColor="#5D4037" android:pathData="M240,80 L244,80 L244,200 L240,200 Z"/>
+    <path android:fillColor="#4E342E" android:pathData="M285,90 L289,90 L289,200 L285,200 Z"/>
+    <path android:fillColor="#5D4037" android:pathData="M330,75 L334,75 L334,200 L330,200 Z"/>
+    <path android:fillColor="#4E342E" android:pathData="M370,85 L374,85 L374,200 L370,200 Z"/>
+
+    <!-- Canopy blobs -->
+    <path android:fillColor="#1B5E20" android:pathData="M18,70 Q32,50 46,68 Q40,78 18,78 Z"/>
+    <path android:fillColor="#2E7D32" android:pathData="M53,64 Q67,44 81,62 Q75,72 53,72 Z"/>
+    <path android:fillColor="#1B5E20" android:pathData="M96,68 Q110,48 124,66 Q118,76 96,76 Z"/>
+    <path android:fillColor="#388E3C" android:pathData="M138,60 Q152,40 166,58 Q160,70 138,70 Z"/>
+    <path android:fillColor="#1B5E20" android:pathData="M183,70 Q197,50 211,68 Q205,80 183,80 Z"/>
+    <path android:fillColor="#2E7D32" android:pathData="M228,62 Q242,42 256,60 Q250,72 228,72 Z"/>
+    <path android:fillColor="#1B5E20" android:pathData="M273,72 Q287,52 301,70 Q295,82 273,82 Z"/>
+    <path android:fillColor="#388E3C" android:pathData="M318,58 Q332,38 346,56 Q340,68 318,68 Z"/>
+    <path android:fillColor="#2E7D32" android:pathData="M358,68 Q372,48 386,66 Q380,78 358,78 Z"/>
+
+    <!-- Fern gully floor -->
+    <path android:fillColor="#33691E"
+        android:pathData="M0,190 L400,190 L400,240 L0,240 Z"/>
+    <!-- Ferns -->
+    <path android:fillColor="#558B2F" android:pathData="M10,190 Q30,170 50,190 Q30,200 10,190 Z"/>
+    <path android:fillColor="#689F38" android:pathData="M40,190 Q60,165 80,188 Q60,200 40,190 Z"/>
+    <path android:fillColor="#558B2F" android:pathData="M300,190 Q320,168 340,190 Q320,202 300,190 Z"/>
+    <path android:fillColor="#689F38" android:pathData="M340,190 Q360,172 380,190 Q360,200 340,190 Z"/>
+
+    <!-- Puffing Billy steam train (simple) -->
+    <path android:fillColor="#37474F"
+        android:pathData="M140,170 L260,170 L260,190 L140,190 Z"/>
+    <path android:fillColor="#263238"
+        android:pathData="M140,170 L170,155 L200,155 L200,170 Z"/>
+    <!-- Chimney -->
+    <path android:fillColor="#212121"
+        android:pathData="M158,145 L166,145 L166,155 L158,155 Z"/>
+    <!-- Steam puff -->
+    <path android:fillColor="#FFFFFFAA"
+        android:pathData="M155,130 Q162,118 170,130 Q163,138 155,130 Z"/>
+    <!-- Wheels -->
+    <path android:fillColor="#212121" android:pathData="M160,188 A10,10 0 1,1 162,188 Z"/>
+    <path android:fillColor="#212121" android:pathData="M210,188 A10,10 0 1,1 212,188 Z"/>
+    <path android:fillColor="#212121" android:pathData="M240,188 A10,10 0 1,1 242,188 Z"/>
+    <!-- Train windows -->
+    <path android:fillColor="#B3E5FC" android:pathData="M215,160 L235,160 L235,170 L215,170 Z"/>
+    <path android:fillColor="#B3E5FC" android:pathData="M240,160 L255,160 L255,170 L240,170 Z"/>
+
+    <!-- Label background -->
+    <path android:fillColor="#CC1B5E20"
+        android:pathData="M0,205 L400,205 L400,240 L0,240 Z"/>
+
+</vector>
